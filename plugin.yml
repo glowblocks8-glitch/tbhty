@@ -1,0 +1,20 @@
+name: ServerTV
+main: com.servertv.ServerTV
+version: ${project.version}
+api-version: '1.21'
+description: Item-frame TV that plays YouTube for everyone on the server
+commands:
+  tv:
+    description: ServerTV main command
+    usage: /tv <spawn|menu|play|search|pause|stop|remove|remote|list>
+    aliases: [servertv, ytv]
+permissions:
+  servertv.use:
+    description: Use TVs (menu, play, search)
+    default: true
+  servertv.spawn:
+    description: Spawn TVs
+    default: true
+  servertv.admin:
+    description: Remove/control any TV
+    default: op

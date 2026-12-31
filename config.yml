@@ -1,0 +1,14 @@
+# ServerTV config
+default-width: 5        # TV width in maps (1 map = 128 px)
+default-height: 3
+max-width: 8
+max-height: 5
+fps: 6                  # more fps = more lag / network use
+max-tvs-per-player: 2
+max-active-streams: 3   # how many TVs may play at the same time
+control-range: 40       # blocks: how near a player must be for menu / remote / swap key
+swap-key-menu: true     # Sneak + F (swap hands) opens TV menu (works on Bedrock too)
+give-remote-on-join: false
+max-resolution-height: 480   # quality requested from YouTube (source), screen itself is low-res
+yt-dlp-path: yt-dlp
+ffmpeg-path: ffmpeg
